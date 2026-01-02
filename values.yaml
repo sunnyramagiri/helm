@@ -1,0 +1,10 @@
+image:
+  repository: sunnyramagiri/myapp
+  tag: latest
+  pullPolicy: IfNotPresent
+
+replicaCount: 1
+
+service:
+  type: NodePort
+  port: 8080
